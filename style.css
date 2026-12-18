@@ -1,0 +1,16 @@
+html, body, .gjs-frame, #wrapper {
+  scroll-behavior: smooth !important;
+}
+
+body {
+  background-color: #f8fafc;
+  background-image:
+    radial-gradient(at 10% 20%, hsla(150, 100%, 85%, 0.5) 0px, transparent 50%),
+    radial-gradient(at 90% 10%, hsla(200, 100%, 85%, 0.5) 0px, transparent 50%),
+    radial-gradient(at 50% 80%, hsla(280, 100%, 85%, 0.5) 0px, transparent 50%),
+    radial-gradient(at 80% 90%, hsla(50, 100%, 85%, 0.5) 0px, transparent 50%);
+  background-attachment: fixed;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
